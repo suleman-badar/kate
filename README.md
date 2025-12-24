@@ -50,6 +50,9 @@ All files shall contain a proper "SPDX-License-Identifier: LGPL-2.0-or-later" or
 
 ## kate.git content
 
+
+
+
 ### apps
 
 The apps folder contains both the Kate and KWrite applications itself and their shared implementation.
